@@ -1,0 +1,160 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.10",
+  "count": 500000,
+  "seed": 42,
+  "window": [
+    -100.0,
+    -80.0,
+    100.0,
+    80.0
+  ],
+  "repeats": 40,
+  "rows": [
+    {
+      "density": 0.5,
+      "depth": 0,
+      "build_ms": 13.563332991907373,
+      "median_ms": 3.329270999529399,
+      "p95_ms": 3.470448248117463,
+      "candidates": 53.75,
+      "visited": 1.0
+    },
+    {
+      "density": 0.5,
+      "depth": 3,
+      "build_ms": 77.50291700358503,
+      "median_ms": 0.15235449973260984,
+      "p95_ms": 0.28364520985633135,
+      "candidates": 53.75,
+      "visited": 19.0
+    },
+    {
+      "density": 0.5,
+      "depth": 5,
+      "build_ms": 125.40545899537392,
+      "median_ms": 0.11793750309152529,
+      "p95_ms": 0.18387644013273524,
+      "candidates": 53.75,
+      "visited": 33.0
+    },
+    {
+      "density": 0.5,
+      "depth": 7,
+      "build_ms": 190.21054099721368,
+      "median_ms": 0.13235399819677696,
+      "p95_ms": 0.19981314981123433,
+      "candidates": 53.75,
+      "visited": 44.4
+    },
+    {
+      "density": 0.5,
+      "depth": 9,
+      "build_ms": 171.87233400181867,
+      "median_ms": 0.13722899893764406,
+      "p95_ms": 0.20858544958173295,
+      "candidates": 53.75,
+      "visited": 44.4
+    },
+    {
+      "density": 1.0,
+      "depth": 0,
+      "build_ms": 14.18625000223983,
+      "median_ms": 3.3944795068237,
+      "p95_ms": 3.641037202760344,
+      "candidates": 199.075,
+      "visited": 1.0
+    },
+    {
+      "density": 1.0,
+      "depth": 3,
+      "build_ms": 78.64066600450315,
+      "median_ms": 0.1860210031736642,
+      "p95_ms": 0.3218871934222989,
+      "candidates": 199.075,
+      "visited": 19.0
+    },
+    {
+      "density": 1.0,
+      "depth": 5,
+      "build_ms": 128.41870800184552,
+      "median_ms": 0.15614600852131844,
+      "p95_ms": 0.23915894416859373,
+      "candidates": 199.075,
+      "visited": 33.0
+    },
+    {
+      "density": 1.0,
+      "depth": 7,
+      "build_ms": 168.4101249993546,
+      "median_ms": 0.1693124941084534,
+      "p95_ms": 0.23626634574611668,
+      "candidates": 199.075,
+      "visited": 41.6
+    },
+    {
+      "density": 1.0,
+      "depth": 9,
+      "build_ms": 164.62020800099708,
+      "median_ms": 0.1718540079309605,
+      "p95_ms": 0.2463812481437344,
+      "candidates": 199.075,
+      "visited": 41.6
+    },
+    {
+      "density": 2.0,
+      "depth": 0,
+      "build_ms": 13.545958005124703,
+      "median_ms": 3.469291994406376,
+      "p95_ms": 3.7113521007995587,
+      "candidates": 751.325,
+      "visited": 1.0
+    },
+    {
+      "density": 2.0,
+      "depth": 3,
+      "build_ms": 75.23333400604315,
+      "median_ms": 0.29737449949607253,
+      "p95_ms": 0.4651417024433613,
+      "candidates": 751.325,
+      "visited": 19.0
+    },
+    {
+      "density": 2.0,
+      "depth": 5,
+      "build_ms": 122.2992919938406,
+      "median_ms": 0.28310398920439184,
+      "p95_ms": 0.3893118489941116,
+      "candidates": 751.325,
+      "visited": 34.6
+    },
+    {
+      "density": 2.0,
+      "depth": 7,
+      "build_ms": 164.58912499365397,
+      "median_ms": 0.3379789995960891,
+      "p95_ms": 0.4350430965132545,
+      "candidates": 751.325,
+      "visited": 54.3
+    },
+    {
+      "density": 2.0,
+      "depth": 9,
+      "build_ms": 167.3856660054298,
+      "median_ms": 0.31574950844515115,
+      "p95_ms": 0.40093539500958286,
+      "candidates": 751.325,
+      "visited": 54.3
+    }
+  ],
+  "comparison": {
+    "cohen_ms": 694.3004579952685,
+    "liang_ms": 40.187916994909756,
+    "cohen_multiplications": 65,
+    "cohen_divisions": 65,
+    "liang_multiplications": 860,
+    "liang_divisions": 771510,
+    "visible": 215
+  }
+}

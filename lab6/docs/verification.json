@@ -1,0 +1,44 @@
+{
+  "python": "3.12.10",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "qt_platform": "cocoa",
+  "frames_per_level": 24,
+  "rows": [
+    {
+      "level": 0,
+      "seed": 0,
+      "V": 44,
+      "F": 88,
+      "viewport": [
+        513,
+        414
+      ],
+      "orbit_median_ms": 4.68764548713807,
+      "all_views_median_ms": 25.61525000783149
+    },
+    {
+      "level": 1,
+      "seed": 0,
+      "V": 176,
+      "F": 352,
+      "viewport": [
+        513,
+        414
+      ],
+      "orbit_median_ms": 7.368416991084814,
+      "all_views_median_ms": 36.701375007396564
+    },
+    {
+      "level": 2,
+      "seed": 0,
+      "V": 704,
+      "F": 1408,
+      "viewport": [
+        513,
+        414
+      ],
+      "orbit_median_ms": 18.172395997680724,
+      "all_views_median_ms": 74.87208300153725
+    }
+  ]
+}

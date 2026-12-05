@@ -1,0 +1,29 @@
+test_extrusion_coordinates_and_vertex_links (test_lab6.GeometryTests.test_extrusion_coordinates_and_vertex_links) ... ok
+test_refinement_and_checksum (test_lab6.GeometryTests.test_refinement_and_checksum) ... ok
+test_seeds_and_caps (test_lab6.GeometryTests.test_seeds_and_caps) ... ok
+test_arbitrary_axis (test_lab6.MatrixTests.test_arbitrary_axis) ... ok
+test_camera_and_division (test_lab6.MatrixTests.test_camera_and_division) ... ok
+test_composition_and_noncommutativity (test_lab6.MatrixTests.test_composition_and_noncommutativity) ... ok
+test_depth_overlaps (test_lab6.RasterTests.test_depth_overlaps) ... ok
+test_hole_culling_mirror_and_order (test_lab6.RasterTests.test_hole_culling_mirror_and_order) ... ok
+test_lambert (test_lab6.RasterTests.test_lambert) ... ok
+test_perspective_depth_against_rays (test_lab6.RasterTests.test_perspective_depth_against_rays) ... ok
+test_six_plane_clipping (test_lab6.RasterTests.test_six_plane_clipping) ... ok
+test_bad_axis_and_zero_scale (test_ui.InterfaceTests.test_bad_axis_and_zero_scale) ... qt.qpa.fonts: Populating font family aliases took 23 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+This plugin does not support propagateSizeHints()
+ok
+test_camera_mouse_light_and_clipping (test_ui.InterfaceTests.test_camera_mouse_light_and_clipping) ... This plugin does not support propagateSizeHints()
+ok
+test_fit_camera_with_field_of_view_and_aspect (test_ui.InterfaceTests.test_fit_camera_with_field_of_view_and_aspect) ... This plugin does not support propagateSizeHints()
+ok
+test_generate_and_validation (test_ui.InterfaceTests.test_generate_and_validation) ... This plugin does not support propagateSizeHints()
+ok
+test_small_window (test_ui.InterfaceTests.test_small_window) ... This plugin does not support propagateSizeHints()
+ok
+test_transform_matrix_and_reset (test_ui.InterfaceTests.test_transform_matrix_and_reset) ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.290s
+
+OK
